@@ -1,6 +1,6 @@
 # But Can I Do Logic with Local LLMs on Consumer Hardware?
 
-Project for the Machine Learning for NLP course, academic year 2026/2027.
+Project for the 'Machine Learning for NLP II' course, academic year 2026/2027.
 
 
 
