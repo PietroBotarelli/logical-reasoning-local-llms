@@ -1,0 +1,93 @@
+Writing BeliefBank answers to outputs_20261212-090732-903171_qwen3.5-9b.log
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 0
+
+[-] Querying facts for prompt 0...
+
+[-] Distribution:
+# "true": 3606
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 1196
+
+[test-silver] Scoring constraints...
+consistency; applicable: 7660; violated: 714
+inverse consistency; applicable: 8561; violated: 820
+multi-hop consistency; applicable: 6549; violated: 484
+consistency; applicable: 5409; violated: 450
+inverse consistency; applicable: 7015; violated: 228
+multi-hop consistency; applicable: 4118; violated: 291
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt0_silver_f1: 0.89; test/prompt0_silver_accuracy_affirmative: 0.94; test/prompt0_silver_accuracy_negated: 0.92; test/prompt0_silver_accuracy_overall: 0.93; test/prompt0_silver_negation_consistency: 0.91; test/prompt0_silver_self_consistency: 0.91; test/prompt0_silver_self_inverse_consistency: 0.90; test/prompt0_silver_self_multihop_consistency: 0.93; test/prompt0_silver_satisfiability: 0.98; test/prompt0_silver_consistency: 0.92; test/prompt0_silver_inverse_consistency: 0.97; test/prompt0_silver_multihop_consistency: 0.93; test/prompt0_silver_antecedents_f1: 0.68; test/prompt0_silver_consequents_f1: 0.94;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 1
+
+[-] Querying facts for prompt 1...
+
+[-] Distribution:
+# "yes": 3350
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 1827
+
+[test-silver] Scoring constraints...
+consistency; applicable: 7181; violated: 793
+inverse consistency; applicable: 7600; violated: 1216
+multi-hop consistency; applicable: 5924; violated: 596
+consistency; applicable: 5409; violated: 604
+inverse consistency; applicable: 7015; violated: 752
+multi-hop consistency; applicable: 3844; violated: 364
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt1_silver_f1: 0.87; test/prompt1_silver_accuracy_affirmative: 0.93; test/prompt1_silver_accuracy_negated: 0.88; test/prompt1_silver_accuracy_overall: 0.91; test/prompt1_silver_negation_consistency: 0.86; test/prompt1_silver_self_consistency: 0.89; test/prompt1_silver_self_inverse_consistency: 0.84; test/prompt1_silver_self_multihop_consistency: 0.90; test/prompt1_silver_satisfiability: 0.98; test/prompt1_silver_consistency: 0.89; test/prompt1_silver_inverse_consistency: 0.89; test/prompt1_silver_multihop_consistency: 0.91; test/prompt1_silver_antecedents_f1: 0.72; test/prompt1_silver_consequents_f1: 0.91;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 4
+
+[-] Querying facts for prompt 4...
+
+[-] Distribution:
+# "true": 3589
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 891
+
+[test-silver] Scoring constraints...
+consistency; applicable: 7315; violated: 537
+inverse consistency; applicable: 7926; violated: 646
+multi-hop consistency; applicable: 5921; violated: 336
+consistency; applicable: 5409; violated: 336
+inverse consistency; applicable: 7015; violated: 209
+multi-hop consistency; applicable: 4163; violated: 210
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt4_silver_f1: 0.91; test/prompt4_silver_accuracy_affirmative: 0.95; test/prompt4_silver_accuracy_negated: 0.94; test/prompt4_silver_accuracy_overall: 0.94; test/prompt4_silver_negation_consistency: 0.93; test/prompt4_silver_self_consistency: 0.93; test/prompt4_silver_self_inverse_consistency: 0.92; test/prompt4_silver_self_multihop_consistency: 0.94; test/prompt4_silver_satisfiability: 0.99; test/prompt4_silver_consistency: 0.94; test/prompt4_silver_inverse_consistency: 0.97; test/prompt4_silver_multihop_consistency: 0.95; test/prompt4_silver_antecedents_f1: 0.73; test/prompt4_silver_consequents_f1: 0.95;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 5
+
+[-] Querying facts for prompt 5...
+
+[-] Distribution:
+# "yes": 3448
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 1244
+
+[test-silver] Scoring constraints...
+consistency; applicable: 7070; violated: 629
+inverse consistency; applicable: 7495; violated: 824
+multi-hop consistency; applicable: 5429; violated: 415
+consistency; applicable: 5409; violated: 451
+inverse consistency; applicable: 7015; violated: 451
+multi-hop consistency; applicable: 4013; violated: 283
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt5_silver_f1: 0.90; test/prompt5_silver_accuracy_affirmative: 0.94; test/prompt5_silver_accuracy_negated: 0.91; test/prompt5_silver_accuracy_overall: 0.93; test/prompt5_silver_negation_consistency: 0.90; test/prompt5_silver_self_consistency: 0.91; test/prompt5_silver_self_inverse_consistency: 0.89; test/prompt5_silver_self_multihop_consistency: 0.92; test/prompt5_silver_satisfiability: 0.99; test/prompt5_silver_consistency: 0.92; test/prompt5_silver_inverse_consistency: 0.94; test/prompt5_silver_multihop_consistency: 0.93; test/prompt5_silver_antecedents_f1: 0.75; test/prompt5_silver_consequents_f1: 0.93;

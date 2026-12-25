@@ -1,0 +1,11 @@
+name: loco-eval
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - torch
+      - scikit-learn
+      - tqdm
+      - pysdd==0.2.12

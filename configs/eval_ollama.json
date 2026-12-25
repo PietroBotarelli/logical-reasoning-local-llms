@@ -1,0 +1,5 @@
+{
+    "model": "qwen3.5:0.8b",
+    "batch_size": 4,
+    "verbose": true
+}

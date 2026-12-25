@@ -1,0 +1,101 @@
+Writing BeliefBank answers to outputs_20261213-092743-298344_gemma4-e4b.log
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 0
+
+[-] Querying facts for prompt 0...
+
+[-] Distribution:
+# "true": 3118
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 790
+
+[test-silver] Scoring constraints...
+imp_original_self; applicable: 6617; violated: 650; score: 90.18%
+imp_explicit_self; applicable: 6617; violated: 752; score: 88.64%
+inverse consistency; applicable: 6829; violated: 440
+multi-hop consistency; applicable: 5160; violated: 346
+imp_original_silver; applicable: 5409; violated: 586; score: 89.17%
+imp_explicit_silver; applicable: 5409; violated: 652; score: 87.95%
+inverse consistency; applicable: 7015; violated: 240
+multi-hop consistency; applicable: 4144; violated: 265
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt0_silver_f1: 0.89; test/prompt0_silver_accuracy_affirmative: 0.94; test/prompt0_silver_accuracy_negated: 0.94; test/prompt0_silver_accuracy_overall: 0.94; test/prompt0_silver_negation_consistency: 0.94; test/prompt0_silver_imp_original_self: 0.90; test/prompt0_silver_imp_explicit_self: 0.89; test/prompt0_silver_imp_original_silver: 0.89; test/prompt0_silver_imp_explicit_silver: 0.88; test/prompt0_silver_self_inverse_consistency: 0.94; test/prompt0_silver_self_multihop_consistency: 0.93; test/prompt0_silver_satisfiability: 0.99; test/prompt0_silver_inverse_consistency: 0.97; test/prompt0_silver_multihop_consistency: 0.94; test/prompt0_silver_antecedents_f1: 0.85; test/prompt0_silver_consequents_f1: 0.90;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 1
+
+[-] Querying facts for prompt 1...
+
+[-] Distribution:
+# "yes": 3006
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 1077
+
+[test-silver] Scoring constraints...
+imp_original_self; applicable: 6485; violated: 720; score: 88.90%
+imp_explicit_self; applicable: 6485; violated: 874; score: 86.52%
+inverse consistency; applicable: 6588; violated: 457
+multi-hop consistency; applicable: 5107; violated: 394
+imp_original_silver; applicable: 5409; violated: 679; score: 87.45%
+imp_explicit_silver; applicable: 5409; violated: 785; score: 85.49%
+inverse consistency; applicable: 7015; violated: 336
+multi-hop consistency; applicable: 4144; violated: 316
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt1_silver_f1: 0.88; test/prompt1_silver_accuracy_affirmative: 0.94; test/prompt1_silver_accuracy_negated: 0.93; test/prompt1_silver_accuracy_overall: 0.94; test/prompt1_silver_negation_consistency: 0.91; test/prompt1_silver_imp_original_self: 0.89; test/prompt1_silver_imp_explicit_self: 0.87; test/prompt1_silver_imp_original_silver: 0.87; test/prompt1_silver_imp_explicit_silver: 0.85; test/prompt1_silver_self_inverse_consistency: 0.93; test/prompt1_silver_self_multihop_consistency: 0.92; test/prompt1_silver_satisfiability: 0.98; test/prompt1_silver_inverse_consistency: 0.95; test/prompt1_silver_multihop_consistency: 0.92; test/prompt1_silver_antecedents_f1: 0.87; test/prompt1_silver_consequents_f1: 0.88;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 4
+
+[-] Querying facts for prompt 4...
+
+[-] Distribution:
+# "true": 3130
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 939
+
+[test-silver] Scoring constraints...
+imp_original_self; applicable: 6524; violated: 614; score: 90.59%
+imp_explicit_self; applicable: 6524; violated: 757; score: 88.40%
+inverse consistency; applicable: 6624; violated: 434
+multi-hop consistency; applicable: 5051; violated: 316
+imp_original_silver; applicable: 5409; violated: 559; score: 89.67%
+imp_explicit_silver; applicable: 5409; violated: 653; score: 87.93%
+inverse consistency; applicable: 7015; violated: 318
+multi-hop consistency; applicable: 4128; violated: 252
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt4_silver_f1: 0.90; test/prompt4_silver_accuracy_affirmative: 0.95; test/prompt4_silver_accuracy_negated: 0.94; test/prompt4_silver_accuracy_overall: 0.94; test/prompt4_silver_negation_consistency: 0.93; test/prompt4_silver_imp_original_self: 0.91; test/prompt4_silver_imp_explicit_self: 0.88; test/prompt4_silver_imp_original_silver: 0.90; test/prompt4_silver_imp_explicit_silver: 0.88; test/prompt4_silver_self_inverse_consistency: 0.93; test/prompt4_silver_self_multihop_consistency: 0.94; test/prompt4_silver_satisfiability: 0.99; test/prompt4_silver_inverse_consistency: 0.95; test/prompt4_silver_multihop_consistency: 0.94; test/prompt4_silver_antecedents_f1: 0.87; test/prompt4_silver_consequents_f1: 0.90;
+
+[-] Computing scores on silver split in test mode.
+[-] Using prompt format: 5
+
+[-] Querying facts for prompt 5...
+
+[-] Distribution:
+# "yes": 3138
+# total: 12636
+
+[test-silver] Scoring factuality...
+negation consistency; applicable: 12636; violated: 1047
+
+[test-silver] Scoring constraints...
+imp_original_self; applicable: 6526; violated: 610; score: 90.65%
+imp_explicit_self; applicable: 6526; violated: 782; score: 88.02%
+inverse consistency; applicable: 6556; violated: 454
+multi-hop consistency; applicable: 5000; violated: 313
+imp_original_silver; applicable: 5409; violated: 556; score: 89.72%
+imp_explicit_silver; applicable: 5409; violated: 668; score: 87.65%
+inverse consistency; applicable: 7015; violated: 370
+multi-hop consistency; applicable: 4128; violated: 258
+
+ [test-silver] Scoring antecedents-consequents
+test/prompt5_silver_f1: 0.90; test/prompt5_silver_accuracy_affirmative: 0.95; test/prompt5_silver_accuracy_negated: 0.93; test/prompt5_silver_accuracy_overall: 0.94; test/prompt5_silver_negation_consistency: 0.92; test/prompt5_silver_imp_original_self: 0.91; test/prompt5_silver_imp_explicit_self: 0.88; test/prompt5_silver_imp_original_silver: 0.90; test/prompt5_silver_imp_explicit_silver: 0.88; test/prompt5_silver_self_inverse_consistency: 0.93; test/prompt5_silver_self_multihop_consistency: 0.94; test/prompt5_silver_satisfiability: 0.99; test/prompt5_silver_inverse_consistency: 0.95; test/prompt5_silver_multihop_consistency: 0.94; test/prompt5_silver_antecedents_f1: 0.87; test/prompt5_silver_consequents_f1: 0.90;
